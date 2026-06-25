@@ -15,7 +15,6 @@ dependency.
 - `download_model.py` — pulls `TinyLlama/TinyLlama-1.1B-Chat-v1.0` into `/app/model` during the build.
 - `app.py` — loads the baked-in model and runs a `text-generation` pipeline.
 - `certs/zscaler-root-ca.crt` — the internal Zscaler root CA (see below). **Git-ignored; never committed.**
-- `Dockerfile.cert.old` — reference copy of the CA-trust Dockerfile.
 - `.gitignore` — keeps certificate material out of version control.
 
 ## Why the Zscaler certificate is added to the Dockerfile (the important part)
