@@ -1,0 +1,5 @@
+# Internal Zscaler root CA certificate — do NOT commit or upload
+certs/
+certs/zscaler-root-ca.crt
+*.crt
+*.pem
